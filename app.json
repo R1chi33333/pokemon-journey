@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "皮卡丘的旅行",
+    "slug": "pokemon-journey",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1A1A2E"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.r1chi33333.pokemonjourney"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1A1A2E"
+      },
+      "package": "com.r1chi33333.pokemonjourney"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "pokemon-journey"
+      }
+    }
+  }
+}
